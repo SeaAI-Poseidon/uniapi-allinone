@@ -1,3 +1,4 @@
+ARG UNI_API_IMAGE=docker.io/yym68686/uni-api:latest
 # All-in-one: uni-api + uni-api-web console + analytics-api + PostgreSQL + nginx
 # Altare 单 app 单镜像单对外端口（APP_PORT）。构建时从上游 GitHub 拉源码。
 # 可用 build args 固定上游版本：UNI_API_WEB_REF / UNI_API_IMAGE
